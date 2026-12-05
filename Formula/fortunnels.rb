@@ -2,26 +2,26 @@
 class Fortunnels < Formula
   desc "ForTunnels CLI client for secure tunneling"
   homepage "https://fortunnels.ru"
-  version "13"
+  version "4"
 
   if OS.mac? && Hardware::CPU.intel?
     url "https://fortunnels.ru/landing-assets/downloads/fortunnels-macos+amd64.tar.gz"
-    sha256 "11025643f188c82184310f29a43d5afc1a6a27d37398dd17ee483d2301b8720c"
+    sha256 "c73f77f8d91ffa8791ccaa83ac4cccfe143e7b92cdf4f2b46cdb421012e1d7b7"
   end
 
   if OS.mac? && Hardware::CPU.arm?
     url "https://fortunnels.ru/landing-assets/downloads/fortunnels-macos+arm64.tar.gz"
-    sha256 "dcef9640d1f2b4a3d84284c72bd72d3a92db3a66fb3b3687d853dda879f0ff90"
+    sha256 "39d0e6ae359481ef3287b25548706bc43c4d0b840bfd0a26f3a32e591bf4f754"
   end
 
   if OS.linux? && Hardware::CPU.intel?
     url "https://fortunnels.ru/landing-assets/downloads/fortunnels-linux+amd64.tar.gz"
-    sha256 "ac61c2fa03ee2530011e034d7db6964b459f6e845ca20b5eb5ee9c6793830c88"
+    sha256 "cdca840ebec05484009acedafedab868c5e007047a66c957309dd94a578436bc"
   end
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
     url "https://fortunnels.ru/landing-assets/downloads/fortunnels-linux+arm64.tar.gz"
-    sha256 "009266ea7f9be65c084f79c976d9f94f91ac242e15c37173b0f1d5f4a93e34ef"
+    sha256 "634b6d6e275b184520b18b9292450770937b962a874173d0dec3f719a543c8a5"
   end
 
   def install
