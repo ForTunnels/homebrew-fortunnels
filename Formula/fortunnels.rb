@@ -5,22 +5,22 @@ class Fortunnels < Formula
   version "4"
 
   if OS.mac? && Hardware::CPU.intel?
-    url "https://fortunnels.ru/landing-assets/downloads/fortunnels-macos+amd64.tar.gz"
+    url "https://fortunnels.ru/landing-assets/downloads/versions/4/fortunnels-macos+amd64.tar.gz"
     sha256 "c73f77f8d91ffa8791ccaa83ac4cccfe143e7b92cdf4f2b46cdb421012e1d7b7"
   end
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://fortunnels.ru/landing-assets/downloads/fortunnels-macos+arm64.tar.gz"
+    url "https://fortunnels.ru/landing-assets/downloads/versions/4/fortunnels-macos+arm64.tar.gz"
     sha256 "39d0e6ae359481ef3287b25548706bc43c4d0b840bfd0a26f3a32e591bf4f754"
   end
 
   if OS.linux? && Hardware::CPU.intel?
-    url "https://fortunnels.ru/landing-assets/downloads/fortunnels-linux+amd64.tar.gz"
+    url "https://fortunnels.ru/landing-assets/downloads/versions/4/fortunnels-linux+amd64.tar.gz"
     sha256 "cdca840ebec05484009acedafedab868c5e007047a66c957309dd94a578436bc"
   end
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://fortunnels.ru/landing-assets/downloads/fortunnels-linux+arm64.tar.gz"
+    url "https://fortunnels.ru/landing-assets/downloads/versions/4/fortunnels-linux+arm64.tar.gz"
     sha256 "634b6d6e275b184520b18b9292450770937b962a874173d0dec3f719a543c8a5"
   end
 
